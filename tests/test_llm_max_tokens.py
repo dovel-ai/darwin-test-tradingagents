@@ -89,7 +89,7 @@ def test_openai_and_google_clients_accept_the_kwarg():
     from tradingagents.llm_clients.google_client import GoogleClient  # noqa: F401
     assert "max_tokens" in openai_client._PASSTHROUGH_KWARGS
     # Google client forwards max_output_tokens through construction.
-    llm = GoogleClient("gemini-3.5-flash", api_key="x", max_output_tokens=8192).get_llm()
+    llm = GoogleClient("gemini-3.6-flash", api_key="x", max_output_tokens=8192).get_llm()
     assert getattr(llm, "max_output_tokens", None) == 8192
 
 

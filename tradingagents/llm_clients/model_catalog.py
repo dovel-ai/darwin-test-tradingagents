@@ -132,7 +132,7 @@ MODEL_OPTIONS: ProviderModeOptions = {
         "deep": [
             ("Gemini 3.8 Flash - Most capable Flash, 1M context", "gemini-3.8-flash"),
             ("Gemini 3.1 Pro - Reasoning-first, complex workflows (preview)", "gemini-3.1-pro-preview"),
-            ("Gemini 3.5 Flash - Previous Flash, strong agentic + coding", "gemini-3.5-flash"),
+            ("Gemini 3.6 Flash - Previous Flash, strong agentic + coding", "gemini-3.6-flash"),
             ("Custom model ID", "custom"),
         ],
     },
